@@ -14,7 +14,7 @@ const navItems = [
   { label: "Fidanım", href: "/my-plant", icon: Sprout },
   { label: "Ormanımız", href: "/forest", icon: Trees },
   { label: "Paylaşım Kazanı", href: "/paylasim-kazani", icon: CookingPot },
-  { label: "Liderlik Tablosu", href: "/leaderboard", icon: Trophy },
+  { label: "Yeşil Liderlik Tablosu", href: "/leaderboard", icon: Trophy },
 ];
 export default function Navigation() {
   const path = usePathname(),

@@ -80,7 +80,7 @@ export function Leaderboard() {
           <span className="leaderboard-title-icon">
             <Trophy size={21} />
           </span>
-          <h1>Liderlik Tablosu</h1>
+          <h1>Yeşil Liderlik Tablosu</h1>
         </div>
         <span className="leaderboard-period">Tüm zamanlar</span>
       </div>
